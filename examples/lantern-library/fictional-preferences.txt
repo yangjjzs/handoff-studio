@@ -1,0 +1,9 @@
+Fictional project preferences
+
+Write short explanations for volunteer maintainers.
+Use readable labels and keep keyboard focus visible.
+Show dates with explicit month names in the English interface.
+中文示例偏好：保留来源说明，清楚标注待办事项。
+
+Reference
+The fictional launch review is planned for 15 March 2030.

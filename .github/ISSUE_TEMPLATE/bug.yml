@@ -1,0 +1,21 @@
+name: Bug report
+description: Report a problem in Handoff Studio.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Use fictional content in files, screenshots, and logs. Report vulnerabilities through the private security form.
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: What happened?
+      description: List the steps and describe what you expected. For import problems, include the file format and a small fictional example if possible.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and app version
+      description: Include the browser version and whether you used the hosted demo or a local checkout. For a local checkout, include the version or commit.
+    validations:
+      required: true

@@ -1,0 +1,16 @@
+{
+  "uuid": "fictional-lantern-conversation",
+  "name": "Fictional catalogue handoff",
+  "chat_messages": [
+    {
+      "uuid": "fictional-message-user-1",
+      "sender": "human",
+      "text": "For this fictional demo, keep the catalogue local. A deliberately invalid credential assignment is api_key=\"FICTIONAL_DEMO_NOT_A_REAL_CREDENTIAL\". Mask it before export."
+    },
+    {
+      "uuid": "fictional-message-assistant-1",
+      "sender": "assistant",
+      "text": "Fictional assistant reference. The next step is to test keyboard navigation and document the search empty state. This is a suggested task awaiting review."
+    }
+  ]
+}

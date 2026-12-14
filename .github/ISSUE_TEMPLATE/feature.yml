@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest an improvement to the handoff workflow.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Describe your handoff workflow and where you get stuck. Use fictional details in examples.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested behavior
+      description: Describe how you would like the app to behave.
